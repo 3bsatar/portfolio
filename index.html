@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahmoud Mesalem — QA Automation Engineer</title>
+<meta name="description" content="Mahmoud Mesalem is a QA Automation Engineer in Cairo, Egypt. Playwright, TypeScript, Python, API and performance testing, CI/CD. Engineering quality through automation, testing, and code.">
+<meta name="author" content="Mahmoud Mesalem">
+<link rel="canonical" href="https://mahmoud-mesalem.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mahmoud Mesalem">
+<meta property="og:url" content="https://mahmoud-mesalem.vercel.app/">
+<meta property="og:title" content="Mahmoud Mesalem — QA Automation Engineer">
+<meta property="og:description" content="Web, API and mobile test automation with Playwright, Selenium and Appium. ISTQB certified. See my experience, projects and case studies.">
+<meta property="og:image" content="https://mahmoud-mesalem.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mahmoud Mesalem, QA Automation Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mahmoud Mesalem — QA Automation Engineer">
+<meta name="twitter:description" content="Web, API and mobile test automation with Playwright, Selenium and Appium. ISTQB certified.">
+<meta name="twitter:image" content="https://mahmoud-mesalem.vercel.app/assets/og.jpg">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0d10'/><text x='32' y='42' font-size='26' font-family='monospace' font-weight='700' text-anchor='middle' fill='%2338bdf8'>MM</text></svg>">
+<style>
+:root{--bg:#0b0d10;--bg2:#10141a;--card:#131820;--line:#222a35;--tx:#e6e9ee;--mut:#8f99a9;--acc:#38bdf8;--ok:#4ade80;--bad:#f87171;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--tx);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--acc);color:#001;padding:8px 14px;border-radius:8px;z-index:200}
+.progress{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:0;z-index:150}
+header.nav{position:sticky;top:0;z-index:100;background:rgba(11,13,16,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:700;font-size:15px;line-height:1.15}.logo b{color:var(--acc)}.lmark{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font:800 14px ui-monospace,monospace;letter-spacing:-.5px;color:#06121a;background:linear-gradient(135deg,var(--acc),#818cf8);box-shadow:0 4px 14px -4px var(--acc);transition:.25s}.logo:hover .lmark{transform:rotate(-6deg) scale(1.06)}.lname small{display:block;font-size:11px;font-weight:500;color:var(--mut);letter-spacing:.3px;margin-top:2px}
+.nav ul{display:flex;gap:22px;list-style:none;font-size:14px;color:var(--mut)}
+.nav ul a:hover,.nav ul a.on{color:var(--tx)}.nav ul a.on{box-shadow:0 2px 0 var(--acc)}
+.kbtn{display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12px;color:var(--mut);cursor:pointer}
+.kbtn kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font:11px ui-monospace,monospace}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;font-weight:600;font-size:14px;border:1px solid var(--line);background:transparent;cursor:pointer;transition:.2s}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#04121c}.btn.pri:hover{background:#7dd3fc;color:#04121c}
+.hero{position:relative;padding:92px 0 80px;border-bottom:1px solid var(--line);overflow:hidden}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.kicker{color:var(--acc);font-size:14px;margin-bottom:16px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-.035em;font-weight:800}
+.role{font-size:clamp(20px,2.6vw,26px);color:var(--mut);margin:10px 0 20px;font-weight:500;min-height:1.4em}
+.role b{color:var(--tx);font-weight:600}.caret:after{content:"▍";color:var(--acc);animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.tag{font-size:19px;max-width:560px;color:var(--acc)}
+.meta{display:flex;gap:8px 18px;flex-wrap:wrap;margin-top:20px;color:var(--mut);font-size:13px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.term{background:#090b0e;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 30px 70px -30px #000}
+.term .bar{display:flex;align-items:center;gap:7px;padding:9px 14px;border-bottom:1px solid var(--line);background:var(--bg2);font-size:12px;color:var(--mut)}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#2b323d}.term .bar span{margin-left:8px}
+.bar .grp{margin-left:auto;display:flex;gap:6px}
+.sm{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:3px 10px;font:600 11.5px ui-monospace,monospace;cursor:pointer}
+.sm.go{background:var(--acc);border-color:var(--acc);color:#04121c}.sm:disabled{opacity:.5;cursor:default}.sm.on{border-color:var(--bad);color:var(--bad)}
+.term pre{padding:14px 16px;font-size:12.5px;line-height:1.7;white-space:pre-wrap;color:#c9d1dc;min-height:226px}
+.k{color:#c084fc}.s{color:#86efac}.f{color:var(--acc)}
+.out{border-top:1px solid var(--line);padding:12px 16px;font-size:12.5px;min-height:128px}
+.out div{opacity:0;transform:translateX(-6px);transition:.3s}.out div.on{opacity:1;transform:none}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.dim{color:var(--mut)}
+.demo-note{font-size:11px;color:var(--mut);padding:0 16px 10px}
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--acc);font-size:13px;margin-bottom:8px}
+h2{font-size:clamp(26px,3.5vw,36px);letter-spacing:-.025em;margin-bottom:30px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:border-color .2s}
+.card h3{font-size:17px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12.5px;padding:3px 10px;border:1px solid var(--line);border-radius:6px;color:#c4cad5;background:var(--bg2)}
+.about p{color:#c4cad5;margin-bottom:16px;max-width:780px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.fact{border-left:2px solid var(--acc);padding-left:14px}.fact b{display:block;font-size:15px}.fact span{color:var(--mut);font-size:13px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;align-items:center}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:6px 15px;font-size:13px;cursor:pointer;transition:.2s}
+.tab:hover{color:var(--tx)}.tab.on{background:var(--acc);border-color:var(--acc);color:#04121c;font-weight:600}
+.search{margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 12px;color:var(--tx);font-size:13px;min-width:180px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 10px;text-align:center;font-size:13px;transition:.25s}
+.tile img{width:34px;height:34px;display:block;margin:0 auto 10px;filter:grayscale(1) brightness(1.6);transition:.25s}
+.ph{width:34px;height:34px;margin:0 auto 10px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;color:var(--acc);font-size:12px;font-weight:700}
+.tile:hover{border-color:var(--acc);transform:translateY(-3px)}.tile:hover img{filter:none}
+.tile.pop{animation:pop .35s both}@keyframes pop{from{opacity:0;transform:scale(.92)}}
+.empty{color:var(--mut);padding:20px 0}
+.gantt{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 12px;margin-bottom:20px}
+.gantt h4{font-size:12px;color:var(--mut);margin-bottom:12px;font-weight:500}
+.yrs{position:relative;height:18px;margin-left:128px;font-size:11px;color:var(--mut)}
+.yrs span{position:absolute}
+.grow{display:flex;align-items:center;height:30px}
+.grow label{width:128px;flex:none;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:10px}
+.gtrack{position:relative;flex:1;height:100%;border-left:1px solid var(--line)}
+.gbar{position:absolute;top:6px;height:18px;border-radius:5px;background:#1c2a36;border:1px solid #2c4256;cursor:pointer;transition:.2s}
+.gbar.gap{background:repeating-linear-gradient(45deg,#1c2a36 0 6px,#16212b 6px 12px);border-style:dashed}.gbar{transform-origin:left;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}@keyframes grow{from{transform:scaleX(0)}}.gbar:hover{border-color:var(--acc)}.gbar.on{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 3px rgba(56,189,248,.18)}
+.cpt{position:absolute;top:8px;width:14px;height:14px;margin-left:-7px;transform:rotate(45deg);background:var(--acc);border:2px solid var(--bg);border-radius:3px;cursor:pointer;padding:0;transition:.2s;box-shadow:0 0 0 1px var(--acc)}.cpt:hover,.cpt:focus-visible{transform:rotate(45deg) scale(1.35)}.cpt:after{content:attr(data-tip);position:absolute;left:50%;bottom:150%;transform:rotate(-45deg) translate(-35%,-50%);white-space:nowrap;background:var(--bg);border:1px solid var(--acc);color:var(--tx);font:600 11px ui-monospace,monospace;padding:3px 9px;border-radius:6px;opacity:0;pointer-events:none;transition:.2s}.cpt:hover:after,.cpt:focus-visible:after{opacity:1}
+.gbar.now:after{content:"";position:absolute;right:-1px;top:-1px;bottom:-1px;width:3px;background:var(--ok);border-radius:0 5px 5px 0}
+.xp{display:grid;grid-template-columns:270px 1fr;gap:20px}
+.xlist{display:flex;flex-direction:column;gap:8px}
+.xbtn{display:flex;gap:12px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px;cursor:pointer;transition:.2s}
+.xbtn small{display:block;color:var(--mut);font-size:12px;line-height:1.3}.xbtn b{font-size:14px}
+.xbtn:hover{border-color:#3a4351}.xbtn.on{border-color:var(--acc);background:#0f1f2b}
+.logo-img{width:40px;height:40px;border-radius:10px;background:#fff;display:grid;place-items:center;flex:none;overflow:hidden;font-weight:800;color:#0b0d10;font-size:15px}
+.logo-img img{width:26px;height:26px;object-fit:contain}.logo-img.mono-l{background:var(--bg2);border:1px solid var(--line);color:var(--acc)}
+.xpanel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.xhead{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.xhead .logo-img{width:54px;height:54px;border-radius:14px}.xhead .logo-img img{width:34px;height:34px}
+.xhead h3{font-size:23px;line-height:1.2;margin:0}.xhead .org{color:var(--mut)}
+.pill{margin-left:auto;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--mut)}.pill.live{color:var(--ok);border-color:rgba(74,222,128,.4)}
+.when{color:var(--acc);font-size:13px;margin:14px 0 6px}
+.sumry{color:#c4cad5;margin:8px 0 18px;font-size:15.5px}
+.xcols{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.xcols h5{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:10px;font-weight:600}
+.xcols li{list-style:none;padding:8px 0 8px 26px;position:relative;color:#c4cad5;border-bottom:1px solid var(--line);font-size:15px;animation:liIn .45s both}@keyframes liIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.xcols li:before{content:"✓";position:absolute;left:0;color:var(--acc)}
+.xnav{display:flex;justify-content:space-between;margin-top:22px}
+.badge{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:5px;border:1px solid var(--line);color:var(--mut);margin-bottom:12px}
+.badge.personal{color:var(--acc);border-color:rgba(56,189,248,.4)}.badge.training{color:#a5b4fc;border-color:rgba(165,180,252,.4)}.badge.commercial{color:#fbbf24;border-color:rgba(251,191,36,.4)}
+.pcard{cursor:pointer;position:relative;overflow:hidden;display:flex;flex-direction:column;text-align:left;width:100%}
+.pcard:before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0),rgba(56,189,248,.12),transparent 70%);opacity:0;transition:.3s;pointer-events:none}
+.plinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.plink{font:600 12px ui-monospace,monospace;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:5px 12px;transition:.2s}.plink:hover,.plink:focus-visible{background:var(--acc);color:var(--bg)}
+.pcard:hover:before{opacity:1}.pcard:hover{border-color:var(--acc)}.pcard.hide{display:none}
+.open-hint{margin-top:14px;color:var(--acc);font-size:13px;font-weight:600}
+.note{margin-top:22px;color:var(--mut);font-size:13px;border:1px dashed var(--line);border-radius:8px;padding:12px 16px}
+dialog{margin:auto;background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:16px;max-width:720px;width:calc(100% - 32px);max-height:90vh;padding:0;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+dialog .in{padding:30px;position:relative}dialog h3{font-size:25px;margin-bottom:6px}
+.x{position:absolute;top:14px;right:14px;background:none;border:1px solid var(--line);width:34px;height:34px;border-radius:8px;cursor:pointer}.x:hover{border-color:var(--acc);color:var(--acc)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 6px}
+.node{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer;transition:.25s}
+.node.lit{border-color:var(--acc);color:var(--acc);background:#0f1f2b}
+.arrow{color:var(--line)}.arrow.lit{color:var(--acc)}
+.detail{min-height:44px;color:#c4cad5;font-size:14.5px;border-left:2px solid var(--acc);padding-left:14px;margin:12px 0 18px}
+dialog h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:20px 0 8px;font-weight:600}
+.cert{display:flex;gap:16px;align-items:flex-start;transition:transform .25s,border-color .25s}
+.cert:hover{transform:translateY(-4px);border-color:var(--acc)}.cert:hover .seal{background:var(--acc);color:#04121c}
+.seal{flex:none;width:52px;height:52px;border-radius:12px;border:1px solid var(--acc);color:var(--acc);display:grid;place-items:center;font-size:11px;font-weight:700;text-align:center;line-height:1.1;transition:.25s}
+.cert h3{margin-bottom:2px;font-size:16px}.cert small{color:var(--mut);display:block}
+.cid{display:inline-block;margin:6px 0 2px;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:2px 9px;font-size:12px;color:var(--acc);cursor:pointer}.cid:hover{border-color:var(--acc)}.cert a{font-size:13px;color:var(--acc)}.cert a.todo{color:var(--mut);pointer-events:none}
+.contact p{color:#c4cad5;max-width:560px;margin-bottom:24px}
+footer{padding:30px 0;color:var(--mut);font-size:13px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}footer a:hover{color:var(--acc)}
+#pal{padding:0;max-width:560px;margin-top:12vh}
+#pal input{width:100%;background:var(--bg2);border:0;border-bottom:1px solid var(--line);padding:16px 20px;color:var(--tx);font-size:16px;outline:none}
+#pal ul{list-style:none;max-height:340px;overflow:auto;padding:8px}
+#pal li{padding:10px 14px;border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;font-size:14px}
+#pal li small{color:var(--mut)}#pal li.sel{background:#0f1f2b;color:var(--acc)}
+.avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--acc);padding:3px;background:var(--bg);margin-bottom:18px;display:block}
+.about-grid{display:grid;grid-template-columns:1fr 280px;gap:44px;align-items:start}
+.photo{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 0 6px rgba(56,189,248,.06),0 30px 60px -30px rgba(56,189,248,.35);transition:transform .4s}.photo:hover{transform:translateY(-6px) rotate(-.6deg)}
+.photo:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(160deg,rgba(56,189,248,.28),transparent 45%,rgba(167,139,250,.22));mix-blend-mode:soft-light;pointer-events:none}
+.corner{position:absolute;width:34px;height:34px;z-index:2;border:2px solid var(--acc)}.corner.tl{left:12px;top:12px;border-right:0;border-bottom:0;border-radius:8px 0 0 0}.corner.br{right:12px;bottom:12px;border-left:0;border-top:0;border-radius:0 0 8px 0}
+.chipf{position:absolute;z-index:2;font-size:11px;background:rgba(11,13,16,.8);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:999px;padding:3px 11px;animation:flt 5s ease-in-out infinite}.chipf.f1{right:12px;top:18px}.chipf.f2{left:12px;bottom:40px;animation-delay:-2.5s}@keyframes flt{50%{transform:translateY(-6px)}}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;filter:saturate(1.12) contrast(1.08) brightness(1.03)}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(11,13,16,.75));pointer-events:none}
+.photo figcaption{position:absolute;left:14px;bottom:12px;z-index:1;font-size:12px;color:#fff}
+.shot{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:10px;border:1px solid var(--line);margin-bottom:16px;background:var(--bg2)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s}
+.pcard:hover .shot img{transform:scale(1.05)}
+.shot img.lg{position:absolute;left:12px;bottom:12px;width:40px;height:40px;border-radius:10px;background:#0b0d10;padding:4px;border:1px solid var(--line);object-fit:contain}.pcard:hover .shot img.lg{transform:none}.shot.svgshot{aspect-ratio:auto;display:flex;align-items:center;background:#0d1218}.shot.svgshot svg{width:100%;height:auto}.pcard .open-hint{margin-top:auto;padding-top:14px}.shot.logo-shot{display:grid;place-items:center;background:linear-gradient(135deg,#10141a,#162331)}
+.shot.logo-shot img{width:84px;height:84px;object-fit:contain;border-radius:20px}
+.pcard .meta2{display:flex;gap:6px;align-items:center;color:var(--mut);font-size:12px;margin-top:6px}
+.projs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:22px}
+.pj{display:block;text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;transition:.2s;padding:0}
+.pj:hover{border-color:var(--acc);transform:translateY(-2px)}
+.pj .th{aspect-ratio:16/9;background:#0b0d10 center top/cover;display:grid;place-items:center}
+.pj .th{position:relative}.pj .th img{width:44px;height:44px;border-radius:12px}.pj .th img.lg{position:absolute;left:8px;bottom:8px;width:30px;height:30px;border-radius:8px;background:#0b0d10;padding:3px;border:1px solid var(--line);object-fit:contain}
+.pj .whtile{position:absolute;inset:0;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:radial-gradient(circle at 50% 30%,rgba(56,189,248,.25),transparent 70%),linear-gradient(135deg,#10202c,#0b0d10)}.whtile b{font-size:34px}.whtile i{font:600 10px ui-monospace,monospace;color:var(--acc);font-style:normal;text-align:center;padding:0 8px}.pj .th svg{position:absolute;inset:0;width:100%;height:100%;animation:none}.pj .th svg *{animation:none!important}.pj span{display:block;padding:8px 10px;font-size:13px;font-weight:600}
+.xpanel h5.pt{margin-top:22px;margin-bottom:0}
+.lks{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0}.visit{display:inline-flex;gap:6px;align-items:center;color:var(--acc);font-size:13px;font-weight:600;margin-top:6px}
+.dshot{width:100%;border-radius:10px;border:1px solid var(--line);margin:14px 0 4px;display:block}
+.sub{font-size:22px;margin:56px 0 6px}.subp{color:var(--mut);margin-bottom:20px}.lnk{color:var(--acc);font-weight:600}
+.whfig{margin:-28px -28px 22px;border-bottom:1px solid var(--line);position:relative;overflow:hidden;border-radius:var(--r) var(--r) 0 0}
+.whfig figcaption{position:absolute;left:14px;bottom:8px;font-size:11px;color:var(--mut)}
+.whsvg{display:block;width:100%;height:auto}
+.whsvg .st rect{fill:#10171e;stroke:#2c4256;animation:stp 9s infinite}
+.whsvg .st text{fill:#8f99a9}
+.whsvg .s1 rect{animation-delay:0s}.whsvg .s2 rect{animation-delay:1.5s}.whsvg .s3 rect{animation-delay:3s}.whsvg .s4 rect{animation-delay:4.5s}.whsvg .s5 rect{animation-delay:6s}.whsvg .s6 rect{animation-delay:7.5s}
+@keyframes stp{0%,14%{fill:#0f2a3a;stroke:#38bdf8}18%,100%{fill:#10171e;stroke:#2c4256}}
+.whsvg .bx{animation:belt 7s linear infinite}.whsvg .b2{animation-delay:-1.75s}.whsvg .b3{animation-delay:-3.5s}.whsvg .b4{animation-delay:-5.25s}
+@keyframes belt{from{transform:translateX(300px)}to{transform:translateX(600px)}}
+@media(prefers-reduced-motion:reduce){.whsvg *{animation:none!important}}
+.cert.hl{border-color:var(--acc);transform:translateY(-4px)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .burger{display:block}.kbtn{display:none}
+ .nav ul{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line)}
+ .nav ul.open{display:flex}.nav ul a{display:block;padding:14px 24px}
+ .hero .wrap,.xp,.xcols,.g2,.g3,.about-grid{grid-template-columns:1fr}.photo{max-width:260px}
+ .xlist{flex-direction:row;overflow-x:auto;padding-bottom:6px}.xbtn{flex:none}
+ .facts{grid-template-columns:repeat(2,1fr)}.hero{padding:60px 0}section{padding:60px 0}.search{margin-left:0;width:100%}
+ .grow label{width:84px}.yrs{margin-left:84px}}
+.sm{white-space:nowrap}
+.xp>*,.grid>*,.about-grid>*,.hero .wrap>*{min-width:0}.whfig{max-width:100%}
+@media(max-width:560px){.whfig,.shot.svgshot,.dshot{overflow-x:auto}.whsvg{min-width:600px}.whfig figcaption{position:static;display:block;padding:6px 14px 10px;background:#0d1218}}
+@media(max-width:520px){.term .bar span{display:none}.term pre{font-size:11.5px;min-height:0}.out{font-size:11.5px}.accents{gap:5px}.logo{font-size:14px}.lname small{display:none}.lmark{width:32px;height:32px;font-size:12px}.wrap{padding:0 18px}.xpanel{padding:20px}.whfig{margin:-20px -20px 18px}.pill{margin-left:0}.xhead h3{font-size:20px}.card{padding:20px}dialog .in{padding:22px}h1{font-size:40px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}*:not(.marq .tr){animation-duration:.01s!important}}
+
+.glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(56,189,248,.09),transparent 65%);transform:translate(-50%,-50%);left:-999px;top:-999px}
+main,header,footer{position:relative;z-index:1}
+.marq{-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);overflow:hidden;border-bottom:1px solid var(--line);padding:16px 0;background:var(--bg2);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marq .tr{display:flex;width:max-content;will-change:transform}@media(hover:hover){.marq:hover .tr{animation-play-state:paused}}
+.marq span{display:flex;gap:9px;padding-right:34px;align-items:center;color:var(--mut);font-size:14px;white-space:nowrap}.marq img{width:18px;height:18px;opacity:.75}
+@keyframes mq{to{transform:translateX(-50%)}}
+.accents{display:flex;gap:7px}.accents button{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}.accents button.on{border-color:#fff}
+.totop{position:fixed;right:20px;bottom:20px;z-index:90;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;opacity:0;pointer-events:none;transition:.3s}
+.totop.show{opacity:1;pointer-events:auto}.totop:hover{border-color:var(--acc);color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="progress" id="prog"></div><div class="glow" id="glow"></div><button class="totop" id="totop" aria-label="Back to top">↑</button>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Mahmoud Mesalem, home"><span class="lmark">MM</span><span class="lname">Mahmoud <b>Mesalem</b><small>QA Automation Engineer</small></span></a>
+  <ul id="menu">
+    <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="accents" id="acc" aria-label="Accent color"></div>
+  <button class="kbtn mono" id="kopen" aria-label="Open quick navigation">Jump to… <kbd>⌘K</kbd></button>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="wrap">
+  <div>
+    <img class="avatar" src="assets/me.jpg" alt="Portrait of Mahmoud Mesalem" width="84" height="84">
+    <p class="kicker mono">QA Automation · Web · API · Mobile</p>
+    <h1>Mahmoud Mesalem</h1>
+    <p class="role" id="role"><b></b></p>
+    <p class="tag">Engineering Quality Through Automation, Testing, and Code.</p>
+    <div class="meta mono"><span>📍 Cairo, Egypt</span><span>QA since 2023</span><span>ISTQB Advanced · Test Automation Engineer</span><span>Playwright · Selenium · Appium</span></div>
+    <div class="cta">
+      <a class="btn pri" href="#projects">View projects</a>
+      <a class="btn" href="Mahmoud-Mesalem-CV.pdf" download>Download CV</a>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+  </div>
+  <div class="term">
+    <div class="bar"><i></i><i></i><i></i><span class="mono">checkout.spec.ts</span>
+      <div class="grp"><button class="sm" id="brk" aria-pressed="false">🐞 Break it</button><button class="sm go" id="run">▶ Run</button></div></div>
+    <pre class="mono" id="code" aria-label="Playwright test example"></pre>
+    <div class="out mono" id="out" aria-live="polite"></div>
+    <div class="demo-note mono">// interactive demo, illustrative only, not real results</div>
+  </div>
+</div></section>
+
+<div class="marq" aria-hidden="true"><div class="tr" id="mq"></div></div>
+
+<section id="about" class="about"><div class="wrap">
+  <p class="eyebrow mono">01 / about</p><h2>About me</h2>
+  <div class="about-grid"><div>
+  <p>I'm a QA engineer who tests the way users actually break things, then turns those checks into automation that keeps running. I started in software testing in 2023 and have worked across web, mobile and API products: travel booking, e-learning, a driving-lessons app, a headless CMS, and today warehouse and fulfilment systems at noon.</p>
+  <p>My automation work uses Playwright, Selenium and Appium, built with page objects and structure that stays maintainable as the product grows. Alongside it I do API testing with Postman and Rest Assured, database validation, and performance testing fundamentals with k6 and JMeter.</p>
+  <p>I'm an ISTQB certified tester with six certifications, including Advanced Level Test Automation Engineering, Agile Testing, Mobile Application Testing, Performance Testing and Testing with Generative AI. I care about clear defect reports, honest test coverage, and being easy to work with.</p>
+  <p>Right now I'm going deeper on automation architecture, CI/CD integration and AI-assisted testing.</p>
+  </div>
+  <figure class="photo"><span class="corner tl"></span><span class="corner br"></span><img src="assets/me.jpg" alt="Mahmoud Mesalem"><span class="chipf f1 mono">QA Automation</span><span class="chipf f2 mono">Cairo, EG</span><figcaption class="mono">Mahmoud Mesalem</figcaption></figure></div>
+  <div class="facts">
+    <div class="fact"><b>Since 2023</b><span>Software testing &amp; QA</span></div>
+    <div class="fact"><b>Playwright · Selenium · Appium</b><span>Automation stack</span></div>
+    <div class="fact"><b>Web · Mobile · API</b><span>Testing levels</span></div>
+    <div class="fact"><b>6 × ISTQB</b><span>Certifications</span></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <p class="eyebrow mono">02 / experience</p><h2>Professional experience</h2>
+  <div class="gantt"><h4 class="mono">TIMELINE · click a bar to open it · ◆ = certification earned</h4><div class="yrs" id="yrs"></div><div id="grows"></div></div>
+  <div class="xp"><div class="xlist" id="xlist" role="tablist" aria-label="Employers"></div><div class="xpanel" id="xpanel" role="tabpanel" aria-live="polite"></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <p class="eyebrow mono">03 / projects</p><h2>Real projects I tested</h2>
+  <div class="tabs" id="pfilter"></div>
+  <div class="grid g2" id="projects-grid"></div>
+  <h3 class="sub">Training &amp; practice projects</h3>
+  <p class="subp">Hands-on automation work from my ITI diploma and personal practice. Want to see more? <a class="lnk" href="https://github.com/3bsatar" target="_blank" rel="noopener">Check my GitHub ↗</a></p>
+  <div class="grid g2" id="train-grid"></div>
+  <dialog id="dlg" aria-label="Case study"></dialog>
+  <p class="note">Each project is labeled by type. Client and employer projects describe my testing scope only; I did not build these products, and no confidential business information is shared.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <p class="eyebrow mono">04 / skills</p><h2>Technical skills</h2>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="tiles" id="tiles"></div>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+  <p class="eyebrow mono">05 / certifications</p><h2>ISTQB certifications</h2>
+  <div class="grid g3" id="certs-grid"></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <p class="eyebrow mono">06 / education</p><h2>Education</h2>
+  <div class="grid g2">
+    <div class="card"><h3>B.Sc. Computer and Information Sciences</h3><p>Information Systems Department<br>Ain Shams University</p><p class="mono" style="color:var(--acc);font-size:13px;margin-top:8px">Graduated June 2024</p></div>
+    <div class="card"><h3>Software Testing Professional Diploma</h3><p>Information Technology Institute (ITI)<br>5-month professional diploma</p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <p class="eyebrow mono">07 / contact</p><h2>Get in touch</h2>
+  <p>Open to QA automation roles and conversations about test architecture, CI/CD, and quality engineering.</p>
+  <div class="cta" style="margin-top:0">
+    <a class="btn pri" href="mailto:mahmoudmesalem23@gmail.com">mahmoudmesalem23@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/mahmoud--mesalem" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/3bsatar" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span class="mono">© <span id="y"></span> Mahmoud Mesalem · Cairo, Egypt</span>
+  <span><a href="https://www.linkedin.com/in/mahmoud--mesalem" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/3bsatar" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:mahmoudmesalem23@gmail.com">Email</a></span>
+</div></footer>
+
+<dialog id="pal" aria-label="Quick navigation"><input id="pin" placeholder="Jump to a section, project, or job…" aria-label="Search"><ul id="plist"></ul></dialog>
+
+<script>
+/* ================= CONTENT — edit here ================= */
+const ROLES=["QA Automation Engineer","Playwright & TypeScript","API & Performance Testing","Quality Engineer"];
+const SKILLS=[
+ ["Automation Engineering",["Playwright","Selenium","Appium","TypeScript","Python","Page Object Model","Test Automation Frameworks"]],
+ ["API Testing",["Postman","Rest Assured","REST API Testing","API Automation","Integration Testing"]],
+ ["Performance Testing",["k6","Apache JMeter","Load Testing","Stress Testing","Performance Analysis"]],
+ ["Testing Expertise",["Functional","Regression","Exploratory","Smoke","Integration","Mobile Application","Cross-browser","Test Planning & Case Design","Defect Management"]],
+ ["Tools & Technologies",["Git & GitHub","GitHub Actions","Azure DevOps","Jira","Xray","Charles Proxy","Katalon","Allure Reports"]],
+ ["Additional Expertise",["AI-assisted Testing","GenAI Output Validation","Test Documentation","CI/CD Testing Integration"]]
+];
+const JOBS=[
+ {org:"Noon",domain:"noon.com",role:"QA Analyst",start:"2026-04",end:null,when:"April 2026 – Present",type:"Full-time · Hybrid",
+  sum:"Quality assurance for warehouse management and fulfillment operations: dense business rules, many connected systems, and workflows where a defect shows up on a physical floor.",
+  pts:["Test warehouse management and fulfillment operations across inventory, picking, transfers, and return workflows.","Turn business flows and requirements into test scenarios, then run functional and regression cycles.","Validate data in the database against what the UI and APIs report.","Test APIs directly and build web automation to keep regression coverage consistent across several applications.","Investigate production issues, trace them to the root cause, and validate the fix, working with support and development teams.","Contribute fixes and enhancements through pull requests on the front end and back end.","Check that stock quantities and statuses stay consistent after every operation, from receiving to shipping.","Write clear defect reports with steps, test data, and expected versus actual results, so developers can reproduce quickly.","Build and maintain test cases and regression suites that can be repeated release after release.","Support production issues by reproducing them, narrowing down the failing layer (UI, API, or data), and confirming the fix."],banner:true,
+  tools:["Functional","Regression","API testing","Database validation","Web automation","Root-cause analysis","Pull requests"],projects:["warehouse"]},
+ {org:"Hilbertech",domain:"hilbertech.com",role:"Software Testing Engineer",start:"2025-12",end:"2026-04",when:"December 2025 – April 2026",type:"Remote",
+  sum:"Quality owner for travel booking products on web, iOS, and Android: flight search and booking, payments and installments, and the APIs and notifications behind them.",
+  pts:["Tested Umrah Express across web and mobile: flight search and booking, packages, and customer and agency workflows.","Acted as product manager on high-impact features and proposed UI/UX and wireframe improvements across flight, hotel, and package booking.","Tested Dream & Fly end to end: pricing, booking, payment, installment, and email notification flows.","Covered Flight Fusion, a flight booking portal, in the same functional and regression cycles.","Performed functional, API, exploratory, and regression testing on every release.","Validated payment and installment workflows and inspected traffic with Postman, Charles Proxy, and API logs.","Tracked and verified defects in Azure DevOps.","Checked that prices shown at search stay consistent through booking and payment totals.","Reproduced issues with API logs and Charles Proxy to tell front-end defects from back-end ones.","Tested across browsers and on iOS and Android devices to catch platform-specific problems."],
+  tools:["Postman","Charles Proxy","Azure DevOps","API logs","Web","iOS","Android"],projects:["umrah","dreamfly","fusion"]},
+ {org:"Freelance",logo:"assets/freelance-logo.png",role:"Software Testing Engineer",start:"2023-12",end:"2024-09",when:"December 2023 – September 2024",type:"Self-employed · Remote",
+  sum:"Independent QA for client web and mobile products, owning the cycle from test design to defect verification with a single point of contact for the client.",
+  pts:["Tested 10+ web and mobile applications for different clients.","Designed test cases and wrote clear, reproducible bug reports.","Performed functional, exploratory, and regression testing.","Tested APIs with Postman and re-verified fixes before each handover.","Tested Dryvz, a dual-portal Android app connecting driving instructors with learners.","Tested the Anna's Vesuviano restaurant website: browsing, online ordering, gift cards and account flows.","Took on testing tasks for Capa, a headless CMS with a visual editor, covering editor, publishing and content API behaviour.","Planned testing for each project from the requirements, prioritizing the riskiest flows first.","Ran exploratory sessions to find problems that scripted cases miss.","Retested every fix and ran a regression pass before each handover.","Worked directly with clients, reporting status and findings in plain language."],
+  tools:["Postman","Test design","Bug reporting","Exploratory","Web","Mobile"],projects:["dryvz","annas","capa"]},
+ {org:"ITI",domain:"iti.gov.eg",role:"Software Testing Professional Diploma",start:"2025-07",end:"2025-11",when:"July 2025 – November 2025",type:"5-month diploma · On-site",
+  sum:"Intensive professional program in software testing and test automation, taken through the Intensive Code Camp at the Information Technology Institute.",
+  pts:["Completed the Intensive Code Camp (ICC), delivered in collaboration with the Egyptian Armed Forces.","Built web and cross-browser automation projects with Selenium and Playwright.","Built an API automation project with Rest Assured, POJO classes, and the Builder pattern.","Built a mobile automation framework with Appium, TestNG, and the Page Object Model."],
+  tools:["Selenium","Playwright","Rest Assured","Appium","TestNG","Java","POM"],projects:["iti_pw","iti_web","iti_api","iti_appium"]},
+ {org:"National Service",glyph:"★",gap:true,role:"Mandatory military service",start:"2024-09",end:"2025-06",when:"September 2024 – June 2025",type:"Mandatory service · IT Support",
+  sum:"Completed Egypt's mandatory military service between my freelance work and the ITI diploma. I served in an IT support role, keeping everyday office technology running.",
+  pts:["Worked as IT technical support, handling day-to-day requests from users.","Managed and answered email accounts and mail-related issues.","Set up, maintained and troubleshot printers and other office devices.","Diagnosed and fixed hardware problems on computers and peripherals.","Solved general IT issues quickly so users could keep working.","Built practical troubleshooting habits that I still use when tracing a problem to its source."],tools:["IT support","Hardware troubleshooting","Printers","Email administration"],projects:[]},
+ {org:"ITWORX Education",domain:"itworxedu.com",role:"Software Testing Trainee",start:"2024-06",end:"2024-08",when:"June 2024 – August 2024",type:"Training · On-site",
+  sum:"Hands-on testing inside an Agile team on the MNCC rehabilitation system, a platform supporting the reintegration of ex-prisoners.",
+  pts:["Tested the MNCC rehabilitation system as part of an Agile delivery team.","Ran functional, regression, reliability, and usability testing.","Automated and managed regression runs in Katalon Studio.","Validated APIs with Postman and organized test cases and execution in Xray.","Took part in Agile ceremonies: planning, stand-ups, and reviews.","Executed test cases from Xray and reported results per cycle.","Re-tested fixed defects and checked that earlier features still worked after each change.","Learned how a professional QA team plans, tracks, and reports testing."],
+  tools:["Katalon","Postman","Xray","Agile"],projects:[]},
+ {org:"7P",role:"Software Testing Engineer",start:"2023-09",end:"2023-12",when:"September 2023 – December 2023",type:"Remote",
+  sum:"Sole tester on e-learning platforms, responsible for quality end to end, from student-facing flows to launch readiness.",
+  pts:["Worked as the solo tester for e-learning platforms, so every release depended on my sign-off.","Tested JAW Academy and First Step Academy: courses, quizzes, enrollment, and payments flows.","Wrote test cases, logged defects, and verified fixes.","Ran functional, exploratory, and API testing with Postman.","Checked sign-in, course content, and student flows on every release.","Validated API responses against what the UI displayed.","Reported defects with clear steps and verified each fix before release."],
+  tools:["Postman","Functional","Exploratory","Defect logging","Web"],projects:["jaw","firststep"]},
+ {org:"Paymob",domain:"paymob.com",role:"Quality Assurance Intern",start:"2023-07",end:"2023-08",when:"July 2023 – August 2023",type:"Internship · Hybrid",
+  sum:"First hands-on QA role in a fintech company, covering the whole testing lifecycle across several test types.",
+  pts:["Designed test cases and tracked defects in Jira.","Tested APIs with Postman.","Ran performance tests with Apache JMeter.","Wrote automated checks with SHAFT Engine.","Reported defects with clear reproduction steps and followed them to closure.","Learned the full testing lifecycle: test design, execution, reporting, and retesting."],
+  tools:["Jira","Postman","JMeter","SHAFT Engine"],projects:[]}
+];
+const PROJECTS=[
+ {id:"playwright",type:"personal",label:"Personal automation project",name:"Playwright Automation Framework",tech:["TypeScript","Playwright","GitHub Actions","Allure"],
+  sum:"A TypeScript framework built around maintainable structure, CI execution, and rich failure diagnostics.",
+  flow:[["Tests","Automated regression scenarios written against page objects."],["Page Objects","Page Object Model architecture with reusable automation components."],["Auth state","Authentication state management so tests skip repeated logins."],["Run","Scheduled test execution through GitHub Actions."],["Artifacts","Test artifacts, Allure reporting, and trace collection for debugging."]],
+  pts:["Page Object Model architecture","Reusable automation components","Automated regression scenarios","GitHub Actions integration","Scheduled test execution","Test artifacts and reporting","Authentication state management","Trace collection and debugging"]},
+ {id:"umrah",grp:"Hilbertech",type:"commercial",label:"Commercial · Hilbertech",name:"Umrah Express",url:"https://umrah-express.com/",links:[["Website","https://umrah-express.com/"],["iOS App (App Store)","https://apps.apple.com/eg/app/umrah-express-book-packages/id6759968832"]],img:"assets/umrah.jpg",tech:["Postman","Azure DevOps","Charles Proxy"],
+  sum:"Umrah package, hotel, and flight booking platform on web, iOS, and Android.",
+  flow:[["Search","Flight search."],["Booking","Flight booking."],["Payment","Payment and installment workflows."],["Customer & agency","Customer and agency workflows."],["API","API testing behind the flows."],["Regression","Regression testing across releases."]],
+  pts:["Web and mobile application testing","Flight search and booking","Payment and installment workflows","API testing","Customer and agency workflows","Regression testing"]},
+ {id:"dreamfly",grp:"Hilbertech",type:"commercial",label:"Commercial · Hilbertech",name:"Dream & Fly",url:"https://dreamnfly.com/",img:"assets/dreamfly.jpg",tech:["Postman","API logs","Regression"],
+  sum:"Flight and hotel booking platform, from search and pricing to payment and confirmation emails.",
+  flow:[["Pricing","Flight pricing."],["Booking","Flight booking."],["Payment","Payment workflows."],["Installments","Installment payments."],["Emails","Email notifications."],["API","API validation and regression testing."]],
+  pts:["Flight pricing and booking","Payment workflows","Installment payments","Email notifications","API validation and regression testing"]},
+ {id:"fusion",grp:"Hilbertech",type:"commercial",label:"Commercial · Hilbertech",name:"Flight Fusion",url:"https://flight-fusion.com/",img:"assets/flightfusion.jpg",tech:["Functional","Regression","API"],
+  sum:"Flight booking portal tested alongside Umrah Express and Dream & Fly.",
+  flow:[["Access","Sign-in and account access."],["Booking","Flight booking flows."],["API","API validation behind the portal."],["Regression","Regression testing across releases."]],
+  pts:["Functional testing","Regression testing","API validation"]},
+ {id:"warehouse",grp:"Noon",type:"commercial",label:"Commercial · Noon",name:"Warehouse and Fulfillment Systems",tech:["Functional","Regression","Database","API"],
+  sum:"Testing of enterprise warehouse operations with complex business rules.",
+  flow:[["Inventory","Inventory management."],["Picking","Picking operations."],["Transfers","Transfer operations."],["Quality control","Quality control."],["Returns","Return-to-vendor workflows."],["Rules","Complex business rule validation."]],
+  pts:["Warehouse management workflows","Inventory management","Picking and transfer operations","Quality control","Return-to-vendor workflows","Complex business rule validation"]},
+ {id:"dryvz",grp:"Freelance",type:"commercial",label:"Freelance · Android app",name:"Dryvz",url:"https://play.google.com/store/apps/details?id=com.dryvz",logo:"assets/dryvz.png",tech:["Postman","Mobile","Exploratory"],
+  sum:"Dual-portal app connecting aspiring drivers with driving instructors.",
+  flow:[["Learner portal","Learner-side flows."],["Instructor portal","Instructor-side flows."],["Chat","Chat between learners and instructors."],["Booking","Lesson booking."],["Tracking","Tracking."]],
+  pts:["Manual functional testing","Exploratory testing","API testing with Postman","Chat, booking, and tracking features","Bug reporting and fix verification"]},
+ {id:"firststep",grp:"7P",type:"commercial",label:"7P · e-learning platform",name:"First Step Academy",url:"https://firststepeg.com/",img:"assets/firststep.jpg",logo:"assets/firststep-logo.png",tech:["Postman","Functional","Exploratory"],
+  sum:"Arabic e-learning platform for managing students, courses, and payments.",
+  flow:[["Students","Student management flows."],["Courses","Course flows."],["Payments","Payment flows."],["API","API checks with Postman."]],
+  pts:["Functional testing","Exploratory testing","API testing with Postman","Defect logging and verification"]},
+ {id:"jaw",grp:"7P",type:"commercial",label:"7P · e-learning platform",name:"JAW Academy",url:"https://jawacademy.net/",img:"assets/jaw.jpg",logo:"assets/jaw-logo.svg",tech:["Postman","Functional","Exploratory"],
+  sum:"Arabic e-learning platform for secondary-school mathematics courses.",
+  flow:[["Sign-in","Student sign-in."],["Courses","Course browsing and content."],["API","API checks with Postman."]],
+  pts:["Functional testing","Exploratory testing","API testing with Postman","Defect logging and verification"]},
+ {id:"orange",type:"training",label:"Automation practice project",name:"OrangeHRM Automation",tech:["Playwright","TypeScript","POM","Allure"],
+  sum:"A practice project automating a public HR demo application.",
+  flow:[["UI tests","Automated UI testing."],["Page objects","Reusable page objects."],["Regression","Regression scenarios."],["Reports","Automated test reporting with Allure."]],
+  pts:["Automated UI testing","Reusable page objects","Regression scenarios","Automated test reporting"]}
+];
+PROJECTS.push({id:"annas",grp:"Freelance",type:"commercial",label:"Freelance · restaurant website",name:"Anna's Vesuviano",url:"https://www.annasvesuviano.com/",img:"assets/annas.jpg",logo:"assets/annas-logo.png",tech:["Functional","Responsive","Exploratory"],
+  sum:"Website for a wood-fired pizza restaurant in Providence, Rhode Island, with online ordering for pickup, gift cards, customer accounts and event pages. I took on freelance testing tasks for the site.",
+  flow:[["Browse","Menu, about, team, press, location and events pages must load correctly and read well on phones and desktops."],["Order","Online ordering for pickup: items, cart and checkout need to behave the same way every time."],["Account and gift cards","Sign in, account area and gift card purchase."],["Reporting","Issues reported with steps, screenshots and expected vs actual results, then re-checked after fixes."]],
+  pts:["Freelance, task-based QA for a restaurant website","Functional and exploratory testing of browsing, ordering and account flows","Checked layout and behaviour across screen sizes","Reported bugs with reproduction steps and verified fixes"]});
+PROJECTS.push({id:"capa",grp:"Freelance",type:"commercial",label:"Freelance · web platform",name:"Capa",url:"https://capacms.com/",img:"assets/capa.jpg",logo:"assets/capa-logo.png",tech:["Functional","Exploratory"],
+  sum:"Capa is a hybrid headless CMS: editors work on the real page, developers read content over REST or GraphQL, and every publish goes live in seconds. I took on freelance testing tasks for the platform.",
+  flow:[["Visual editor","Editors change content directly on the live page, so editing flows need checking in the browser."],["Content API","Published content is served over REST and GraphQL, so what editors save must match what the API returns."],["Publish","Publishing is expected to go live quickly, so draft, scheduled and published states matter."],["Reporting","Issues reported with clear steps and expected vs actual results, then re-checked after fixes."]],
+  pts:["Freelance, task-based QA for a headless CMS web platform","Functional and exploratory testing of editor and publishing flows","Checked content behaviour between the editor and the API output","Reported bugs with reproduction steps and verified fixes"]});
+const GH="https://github.com/3bsatar/";
+PROJECTS.push(
+ {id:"iti_pw",type:"training",label:"Training · ITI",name:"Web Automation — Playwright",url:GH+"ITI-Graduation-Web-PlayWright",tech:["Playwright","Cross-browser"],sum:"ITI graduation project re-implemented with Playwright, run across Chromium, Firefox, and WebKit.",flow:[["Framework","A fast, scalable Playwright framework."],["Browsers","Cross-browser runs on Chromium, Firefox, and WebKit."]],pts:["Playwright framework","Cross-browser testing on Chromium, Firefox, and WebKit"]},
+ {id:"iti_web",type:"training",label:"Training · ITI",name:"Web Automation — Selenium",url:GH+"ITI-Graduation-Automation-Web",tech:["Selenium","Java","TestNG"],sum:"Selenium (Java) with TestNG and design patterns.",flow:[["Framework","Selenium with Java and TestNG."],["Patterns","Design patterns for maintainable tests."]],pts:["Selenium WebDriver","TestNG","Design patterns"]},
+ {id:"iti_api",type:"training",label:"Training · ITI",name:"API Automation — Rest Assured",url:GH+"ITI-Graduation-API-Automation",tech:["Rest Assured","POJO","Builder"],sum:"API test suite with POJO classes and the Builder design pattern.",flow:[["POJOs","Typed request and response models."],["Builder","Builder pattern for test data."],["Tests","Rest Assured API tests."]],pts:["Rest Assured","POJO classes","Builder design pattern"]},
+ {id:"iti_appium",type:"training",label:"Training · Mobile",name:"Mobile Automation — Appium",url:GH+"Appium-Practices",tech:["Appium","Java","TestNG"],sum:"Android automation framework with Page Object Model and JSON-driven test data.",flow:[["Framework","Appium (Java) with TestNG."],["POM","Page Object Model."],["Data","JSON-driven test data."],["Scenarios","Navigation, preferences, and drag-and-drop."]],pts:["Appium + TestNG","Page Object Model","JSON test data","Android UI scenarios"]}
+);
+const PID=Object.fromEntries(PROJECTS.map(p=>[p.id,p]));
+const CERTS=[["TAE","Advanced Level — Test Automation Engineering (CTAL-TAE v2.0)","CTAL-TAE2","260929012","2026-09"],["GenAI","Certified Tester — Generative AI","CT-GenAI","260216058","2026-02"],["PT","Performance Testing","CT-PT","251112035","2025-11"],["AT","Agile Tester","CTFL-AT","240905023","2024-09"],["MAT","Mobile Application Testing","CT-MAT","250313020","2025-03"],["CTFL","Certified Tester Foundation Level","CTFL","230411023","2023-04"]];
+
+/* ================= helpers ================= */
+const $=id=>document.getElementById(id);
+const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.innerHTML=x;return e};
+const chips=a=>a.map(s=>`<span class="chip">${s}</span>`).join("");
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+/* hero: role typer */
+(function(){const el=$("role").firstChild;let i=0,j=0,del=false;
+ if(reduce){el.textContent=ROLES[0];return}
+ $("role").classList.add("caret");
+ (function t(){const w=ROLES[i];el.textContent=w.slice(0,j);
+  if(!del&&j<w.length){j++;setTimeout(t,60)}else if(!del){del=true;setTimeout(t,1600)}else if(j>0){j--;setTimeout(t,28)}else{del=false;i=(i+1)%ROLES.length;setTimeout(t,250)}})()})();
+
+/* hero: reactive dot grid */
+(function(){const c=$("fx"),x=c.getContext("2d");let W,H,pts=[],m={x:-999,y:-999};
+ const size=()=>{W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;pts=[];const g=44;for(let a=g/2;a<W;a+=g)for(let b=g/2;b<H;b+=g)pts.push([a,b])};
+ size();addEventListener("resize",size);
+ const hero=c.parentNode;
+ hero.addEventListener("mousemove",e=>{const r=c.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+ hero.addEventListener("mouseleave",()=>m.x=-999);
+ function f(){x.clearRect(0,0,W,H);for(const[p,q]of pts){const d=Math.hypot(p-m.x,q-m.y),k=Math.max(0,1-d/150);
+  x.fillStyle=`rgba(56,189,248,${.12+k*.7})`;x.beginPath();x.arc(p,q,1+k*2.4,0,7);x.fill()}
+  if(!reduce)requestAnimationFrame(f)}f();if(reduce)hero.addEventListener("mousemove",f)})();
+
+/* hero: terminal demo */
+const CODE=[`<span class="k">import</span> { test, expect } <span class="k">from</span> <span class="s">'@playwright/test'</span>;`,``,
+`test(<span class="s">'user can complete checkout'</span>, <span class="k">async</span> ({ page }) => {`,
+`  <span class="k">const</span> cart = <span class="k">new</span> <span class="f">CartPage</span>(page);`,
+`  <span class="k">await</span> cart.<span class="f">addItem</span>(<span class="s">'sku-001'</span>);`,
+`  <span class="k">await</span> cart.<span class="f">checkout</span>();`,
+`  <span class="k">await</span> <span class="f">expect</span>(page.<span class="f">getByRole</span>(<span class="s">'heading'</span>))`,
+`    .<span class="f">toHaveText</span>(<span class="s">'Order confirmed'</span>);`,`});`];
+$("code").innerHTML=CODE.join("\n");
+let broken=false;
+$("brk").onclick=function(){broken=!broken;this.classList.toggle("on",broken);this.setAttribute("aria-pressed",broken);this.textContent=broken?"🐞 Bug injected":"🐞 Break it";runDemo()};
+function runDemo(){const run=$("run"),out=$("out");run.disabled=true;out.innerHTML="";
+ const S=[["dim","▸ launching chromium…"],["ok","✓ add item to cart"],["ok","✓ proceed to checkout"],
+  broken?["bad","✗ expect(heading).toHaveText('Order confirmed')"]:["ok","✓ order confirmation shown"],
+  broken?["bad","  Expected: 'Order confirmed'<br>  Received: 'Payment failed'"]:["ok","1 passed"],
+  broken?["dim","  trace + screenshot saved → test-results/"]:["dim","  done"]];
+ S.forEach((s,i)=>setTimeout(()=>{const d=h("div",s[0],s[1]);out.append(d);requestAnimationFrame(()=>d.classList.add("on"));if(i===S.length-1)run.disabled=false},reduce?0:i*480))}
+$("run").onclick=runDemo;setTimeout(runDemo,600);
+
+/* skills */
+const ICON={"Selenium":"selenium","Appium":"appium","TypeScript":"typescript","Python":"python","Postman":"postman","k6":"k6","Apache JMeter":"apachejmeter","Git & GitHub":"github","GitHub Actions":"githubactions","Jira":"jira"};
+const TOOLS=new Set(["Playwright","Rest Assured","Azure DevOps","Xray","Charles Proxy","Katalon","Allure Reports"]);
+const tile=n=>{const k=ICON[n];if(!k&&!TOOLS.has(n))return `<div class="ph mono">◆</div>${n}`;
+ const ph=`<div class="ph mono">${n.replace(/[^A-Za-z0-9]/g,"").slice(0,2).toUpperCase()}</div>`;
+ return (k?`<img src="https://cdn.simpleicons.org/${k}/ffffff" alt="" data-ph='${ph}' onerror="this.outerHTML=this.dataset.ph">`:ph)+n};
+let cat="All",q="";
+function drawSkills(){document.querySelectorAll("#tabs .tab").forEach(t=>t.classList.toggle("on",t.dataset.c===cat));
+ const base=cat==="All"?SKILLS.flatMap(s=>s[1]):SKILLS.find(s=>s[0]===cat)[1];
+ const items=base.filter(n=>n.toLowerCase().includes(q));
+ $("tiles").innerHTML=items.length?"":`<p class="empty">No skill matches this search.</p>`;
+ items.forEach((n,i)=>{const t=h("div","tile pop",tile(n));t.style.animationDelay=i*20+"ms";$("tiles").append(t)})}
+["All",...SKILLS.map(s=>s[0])].forEach(c=>{const b=h("button","tab",c);b.dataset.c=c;b.setAttribute("role","tab");b.onclick=()=>{cat=c;drawSkills()};$("tabs").append(b)});
+const sr=h("input","search");sr.placeholder="Search skills…";sr.setAttribute("aria-label","Search skills");sr.oninput=()=>{q=sr.value.toLowerCase().trim();drawSkills()};$("tabs").append(sr);
+drawSkills();
+
+/* experience */
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],fmt=d=>{const[y,m]=d.split("-");return MON[+m-1]+" "+y};
+const WH_SVG=`<svg class="whsvg" viewBox="0 0 800 230" role="img" aria-label="Illustration of a fulfillment warehouse flow: inbound, putaway, picking, packing, quality control, dispatch">
+<defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16212b"/><stop offset="1" stop-color="#0d1218"/></linearGradient></defs>
+<rect width="800" height="230" fill="url(#fl)"/>
+<g stroke="#1f2a36" stroke-width="1"><path d="M0 170H800"/><path d="M0 200H800" opacity=".5"/></g>
+<g id="racks" fill="none" stroke="#2c4256" stroke-width="2">
+ <g transform="translate(30,40)"><path d="M0 0v130M110 0v130M0 0h110M0 44h110M0 88h110M0 130h110"/><g fill="#38bdf8" stroke="none" opacity=".85"><rect x="10" y="22" width="26" height="20"/><rect x="44" y="26" width="22" height="16"/><rect x="74" y="20" width="28" height="22"/><rect x="12" y="66" width="30" height="20"/><rect x="60" y="70" width="38" height="16"/><rect x="10" y="108" width="24" height="20"/><rect x="48" y="110" width="30" height="18"/></g></g>
+ <g transform="translate(160,40)"><path d="M0 0v130M110 0v130M0 0h110M0 44h110M0 88h110M0 130h110"/><g fill="#38bdf8" stroke="none" opacity=".55"><rect x="14" y="24" width="30" height="18"/><rect x="58" y="22" width="36" height="20"/><rect x="10" y="68" width="26" height="18"/><rect x="48" y="64" width="44" height="22"/><rect x="16" y="108" width="34" height="20"/><rect x="66" y="112" width="28" height="16"/></g></g>
+</g>
+<g><rect x="300" y="150" width="330" height="14" rx="3" fill="#202b37"/><rect x="300" y="164" width="330" height="4" fill="#111820"/>
+ <g fill="#4ade80" class="boxes"><rect class="bx b1" y="124" width="30" height="26" rx="3"/><rect class="bx b2" y="130" width="24" height="20" rx="3"/><rect class="bx b3" y="122" width="34" height="28" rx="3"/><rect class="bx b4" y="128" width="26" height="22" rx="3"/></g>
+ <g fill="#0d1218" stroke="#2c4256" stroke-width="2"><circle cx="318" cy="167" r="5"/><circle cx="380" cy="167" r="5"/><circle cx="442" cy="167" r="5"/><circle cx="504" cy="167" r="5"/><circle cx="566" cy="167" r="5"/><circle cx="620" cy="167" r="5"/></g></g>
+<g transform="translate(636,92)"><rect x="0" y="30" width="110" height="78" rx="5" fill="#1c2a36" stroke="#2c4256" stroke-width="2"/><rect x="110" y="52" width="44" height="56" rx="5" fill="#243546" stroke="#2c4256" stroke-width="2"/><rect x="118" y="60" width="26" height="18" rx="3" fill="#0d1218"/><circle cx="26" cy="112" r="11" fill="#0d1218" stroke="#38bdf8" stroke-width="2"/><circle cx="126" cy="112" r="11" fill="#0d1218" stroke="#38bdf8" stroke-width="2"/><path d="M12 62h80M12 76h54" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity=".7"/></g>
+<g font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle" fill="#8f99a9">
+ <g class="st s1"><rect x="26" y="8" width="64" height="20" rx="10"/><text x="58" y="22">Inbound</text></g>
+ <g class="st s2"><rect x="100" y="8" width="64" height="20" rx="10"/><text x="132" y="22">Putaway</text></g>
+ <g class="st s3"><rect x="174" y="8" width="64" height="20" rx="10"/><text x="206" y="22">Picking</text></g>
+ <g class="st s4"><rect x="248" y="8" width="64" height="20" rx="10"/><text x="280" y="22">Packing</text></g>
+ <g class="st s5"><rect x="322" y="8" width="64" height="20" rx="10"/><text x="354" y="22">QC</text></g>
+ <g class="st s6"><rect x="396" y="8" width="70" height="20" rx="10"/><text x="431" y="22">Manifest</text></g>
+</g></svg>`;
+const logo=j=>{const m=j.org.slice(0,2).toUpperCase();
+ if(j.glyph)return `<span class="logo-img mono-l">${j.glyph}</span>`;
+ if(j.logo)return `<span class="logo-img"><img src="${j.logo}" alt=""></span>`;
+ return j.domain?`<span class="logo-img"><img src="https://www.google.com/s2/favicons?domain=${j.domain}&sz=64" alt="" onerror="this.parentNode.className='logo-img mono-l';this.parentNode.textContent='${m}'"></span>`:`<span class="logo-img mono-l">${m}</span>`};
+const mi=s=>{const[y,m]=s.split("-");return +y*12+ +m-1};
+const now=new Date(),NOW=now.getFullYear()*12+now.getMonth();
+const T0=mi("2023-03"),T1=NOW+1,SPAN=T1-T0,pc=v=>((v-T0)/SPAN*100).toFixed(2)+"%";
+for(let y=2023;y<=now.getFullYear();y++){const s=h("span","mono",y);s.style.left=pc(Math.max(mi(y+"-01"),T0));$("yrs").append(s)}
+let cur=0;
+function show(i){cur=(i+JOBS.length)%JOBS.length;const j=JOBS[cur];
+ document.querySelectorAll(".xbtn").forEach((b,k)=>{b.classList.toggle("on",k===cur);b.setAttribute("aria-selected",k===cur)});
+ document.querySelectorAll(".gbar").forEach((b,k)=>b.classList.toggle("on",k===cur));
+ const live=!j.end,p=$("xpanel");p.style.animation="none";p.offsetHeight;p.style.animation="";
+ p.innerHTML=`${j.banner?`<figure class="whfig">${WH_SVG}<figcaption class="mono">Illustration · warehouse &amp; fulfillment flow I tested</figcaption></figure>`:""}<div class="xhead">${logo(j)}<div><h3>${j.role}</h3><div class="org">${j.org} · ${j.type}</div></div><span class="pill ${live?"live":""} mono">${live?"● current":"completed"}</span></div>
+  <div class="when mono">${j.when}</div><p class="sumry">${j.sum}</p>
+  ${j.pts.length?`<div class="xcols"><div><h5>What I did</h5><ul>${j.pts.map((t,n)=>`<li style="animation-delay:${n*70}ms">${t}</li>`).join("")}</ul></div>
+  <div><h5>Tools &amp; focus</h5><div class="chips">${chips(j.tools)}</div></div></div>`:""}
+  ${j.projects.length?`<h5 class="pt" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)">Products I worked on · click to open</h5><div class="projs">${j.projects.map(id=>{const p=PID[id];return `<button class="pj" data-id="${id}"><div class="th" style="${p.img?`background-image:url(${p.img})`:""}">${p.logo&&!p.img?`<img src="${p.logo}" alt="">`:p.logo?`<img class="lg" src="${p.logo}" alt="">`:p.id==="warehouse"?`<span class="whtile"><b>📦</b><i>Picking → QC → AWB → Manifest</i></span>`:""}</div><span>${p.name}</span></button>`}).join("")}</div>`:""}
+  <div class="xnav"><button class="btn" id="pv">← Previous</button><button class="btn" id="nx">Next →</button></div>`;
+ $("pv").onclick=()=>show(cur-1);$("nx").onclick=()=>show(cur+1);p.querySelectorAll(".pj").forEach(b=>b.onclick=()=>openProject(PID[b.dataset.id]))}
+JOBS.forEach((j,i)=>{
+ const b=h("button","xbtn",`${logo(j)}<span><b>${j.org}</b><small>${j.role}</small></span>`);b.setAttribute("role","tab");b.onclick=()=>show(i);$("xlist").append(b);
+ const row=h("div","grow",`<label class="mono">${j.org}</label><div class="gtrack"></div>`);
+ const bar=h("button","gbar"+(j.end?"":" now")+(j.gap?" gap":""));bar.setAttribute("aria-label",`${j.org}, ${j.when}`);
+ const s=mi(j.start),e=j.end?mi(j.end)+1:T1;bar.style.left=pc(s);bar.style.width=`calc(${pc(e)} - ${pc(s)})`;
+ bar.onclick=()=>show(i);row.querySelector(".gtrack").append(bar);$("grows").append(row)});
+(function(){const row=h("div","grow",`<label class="mono">Certifications</label><div class="gtrack"></div>`),tr=row.querySelector(".gtrack");
+ CERTS.forEach(([sh,t,c,id,d])=>{const b=h("button","cpt");b.style.left=pc(mi(d));b.dataset.tip=`${sh} · ${fmt(d)}`;b.setAttribute("aria-label",`${t}, earned ${fmt(d)}`);
+  b.onclick=()=>{const card=[...document.querySelectorAll("#certs-grid .cert")][CERTS.findIndex(x=>x[0]===sh)];card.scrollIntoView({behavior:"smooth",block:"center"});card.classList.add("hl");setTimeout(()=>card.classList.remove("hl"),1500)};tr.append(b)});
+ $("grows").append(row)})();
+$("xlist").addEventListener("keydown",e=>{const d=["ArrowDown","ArrowRight"].includes(e.key)?1:["ArrowUp","ArrowLeft"].includes(e.key)?-1:0;if(d){show(cur+d);document.querySelectorAll(".xbtn")[cur].focus();e.preventDefault()}});
+show(0);
+
+/* projects */
+const dlg=$("dlg"),pg=$("projects-grid");
+function openProject(p){
+ dlg.innerHTML=`<div class="in"><button class="x" aria-label="Close">✕</button><span class="badge ${p.type}">${p.label}</span><h3>${p.name}</h3><p style="color:var(--mut)">${p.sum}</p>
+  ${p.img?`<img class="dshot" src="${p.img}" alt="Screenshot of ${p.name}">`:p.id==="warehouse"?`<div class="dshot" style="overflow:hidden;padding:0">${WH_SVG}</div>`:""}${p.links?`<div class="lks">${p.links.map(l=>`<a class="btn" href="${l[1]}" target="_blank" rel="noopener">${l[0]} ↗</a>`).join("")}</div>`:p.url?`<a class="visit" href="${p.url}" target="_blank" rel="noopener">${p.url.includes("play.google")?"View on Google Play":p.url.includes("github.com")?"View on GitHub":"Visit live site"} ↗</a>`:""}
+  <h4 class="mono">${p.type==="commercial"?"Testing scope":"How it fits together"} · click a step</h4>
+  <div class="flow">${p.flow.map((f,i)=>`${i?'<span class="arrow">→</span>':""}<button class="node" data-i="${i}">${f[0]}</button>`).join("")}</div>
+  <div class="detail" id="dt">Select a step to see what it covers.</div>
+  <h4 class="mono">${p.type==="commercial"?"Full scope":"Key features"}</h4><div class="chips">${chips(p.pts)}</div>
+  <h4 class="mono">Tools</h4><div class="chips">${chips(p.tech)}</div>
+  ${p.type==="commercial"?`<p class="note" style="margin-top:20px">My role: tester on this product. The application is not mine, and business details are intentionally omitted.</p>`:""}
+  </div>`;
+ const nodes=[...dlg.querySelectorAll(".node")],arrows=[...dlg.querySelectorAll(".arrow")];let touched=false;
+ const lit=i=>{nodes.forEach((n,k)=>n.classList.toggle("lit",k<=i));arrows.forEach((a,k)=>a.classList.toggle("lit",k<i));$("dt").textContent=p.flow[i][1]};
+ nodes.forEach((n,i)=>n.onclick=()=>{touched=true;lit(i)});
+ dlg.querySelector(".x").onclick=()=>dlg.close();dlg.showModal();
+ nodes.forEach((n,i)=>setTimeout(()=>{if(!touched&&dlg.open)lit(i)},reduce?0:350+i*320))}
+const GROUPS=["All","Noon","Hilbertech","Freelance","7P"];
+const mk=p=>{const a=h("button","card pcard rv",`${p.img?`<span class="shot"><img src="${p.img}" alt="">${p.logo?`<img class="lg" src="${p.logo}" alt="">`:""}</span>`:p.logo?`<span class="shot logo-shot"><img src="${p.logo}" alt=""></span>`:p.id==="warehouse"?`<span class="shot svgshot">${WH_SVG}</span>`:""}<span class="badge ${p.type}">${p.label}</span><h3>${p.name}</h3><p style="color:var(--mut);font-size:15px">${p.sum}</p><div class="chips" style="margin-top:14px">${chips(p.tech)}</div><div class="plinks">${(p.links||(p.url?[[p.type==="training"?"GitHub":"Visit site",p.url]]:[])).map(([t,u])=>`<span class="plink" role="link" tabindex="0" data-u="${u}">${t} ↗</span>`).join("")}</div><div class="open-hint mono">Open case study →</div>`);
+ a.querySelectorAll(".plink").forEach(l=>{const go=e=>{e.stopPropagation();e.preventDefault();window.open(l.dataset.u,"_blank","noopener")};l.onclick=go;l.onkeydown=e=>{if(e.key==="Enter"||e.key===" ")go(e)}});
+ a.dataset.grp=p.grp||"";a.onclick=()=>openProject(p);
+ a.onmousemove=e=>{const r=a.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;a.style.setProperty("--mx",x+"px");a.style.setProperty("--my",y+"px");
+  if(!reduce)a.style.transform=`perspective(900px) rotateY(${(x/r.width-.5)*5}deg) rotateX(${-(y/r.height-.5)*5}deg)`};
+ a.onmouseleave=()=>a.style.transform="";return a};
+const ORD=["Noon","Hilbertech","Freelance","7P"];
+PROJECTS.filter(p=>p.type==="commercial").sort((a,b)=>ORD.indexOf(a.grp)-ORD.indexOf(b.grp)).forEach(p=>pg.append(mk(p)));
+PROJECTS.filter(p=>p.type!=="commercial").forEach(p=>$("train-grid").append(mk(p)));
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+GROUPS.forEach((g,i)=>{const b=h("button","tab"+(i?"":" on"),g);
+ b.onclick=()=>{$("pfilter").querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t===b));pg.querySelectorAll(".pcard").forEach(c=>c.classList.toggle("hide",g!=="All"&&c.dataset.grp!==g))};$("pfilter").append(b)});
+
+/* certs */
+CERTS.forEach(([s,t,c,id,d])=>$("certs-grid").append(h("div","card cert rv",`<div class="seal mono">${s}</div><div><h3>${t}</h3><small>ISTQB · ${c} · earned ${fmt(d)}</small><button class="cid mono" data-id="${id}" title="Click to copy" aria-label="Copy credential ID ${id}">ID ${id} <span>⧉</span></button></div>`)));
+
+document.querySelectorAll(".cid").forEach(b=>b.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(b.dataset.id);const o=b.innerHTML;b.textContent="Copied ✓";setTimeout(()=>b.innerHTML=o,1200)});
+
+/* command palette (Ctrl/Cmd + K) */
+const pal=$("pal"),pin=$("pin"),pl=$("plist");
+const CMDS=[...["about","experience","projects","skills","certifications","education","contact"].map(s=>({t:s[0].toUpperCase()+s.slice(1),k:"Section",f:()=>location.hash="#"+s})),
+ ...JOBS.map((j,i)=>({t:`${j.org} — ${j.role}`,k:"Experience",f:()=>{location.hash="#experience";show(i)}})),
+ ...PROJECTS.map(p=>({t:p.name,k:"Project",f:()=>openProject(p)})),
+ {t:"Download CV",k:"Action",f:()=>{const a=h("a");a.href="Mahmoud-Mesalem-CV.pdf";a.download="";a.click()}},
+ {t:"Email me",k:"Action",f:()=>location.href="mailto:mahmoudmesalem23@gmail.com"}];
+let sel=0,list=[];
+function drawPal(){const v=pin.value.toLowerCase();list=CMDS.filter(c=>c.t.toLowerCase().includes(v));sel=Math.min(sel,Math.max(list.length-1,0));
+ pl.innerHTML="";list.forEach((c,i)=>{const li=h("li",i===sel?"sel":"",`<span>${c.t}</span><small>${c.k}</small>`);li.onclick=()=>go(c);pl.append(li)})}
+const go=c=>{pal.close();setTimeout(c.f,50)};
+const openPal=()=>{pin.value="";sel=0;drawPal();pal.showModal();pin.focus()};
+$("kopen").onclick=openPal;pin.oninput=()=>{sel=0;drawPal()};
+pal.onclick=e=>{if(e.target===pal)pal.close()};
+pin.onkeydown=e=>{if(e.key==="ArrowDown"){sel=Math.min(sel+1,list.length-1);drawPal();e.preventDefault()}if(e.key==="ArrowUp"){sel=Math.max(sel-1,0);drawPal();e.preventDefault()}if(e.key==="Enter"&&list[sel])go(list[sel])};
+addEventListener("keydown",e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){e.preventDefault();pal.open?pal.close():openPal()}});
+
+/* marquee, accent, glow, to-top */
+(function(){const names=["Playwright","TypeScript","Python","Selenium","Appium","Postman","Rest Assured","k6","Apache JMeter","GitHub Actions","Azure DevOps","Jira","Xray","Allure","Katalon","Charles Proxy"];
+ const row=names.map(n=>`<span>${ICON[n]?`<img src="https://cdn.simpleicons.org/${ICON[n]}/ffffff" alt="">`:"◆"} ${n}</span>`).join("");$("mq").innerHTML=row+row;
+ const tr=$("mq");let x=0,last=performance.now(),paused=false;
+ if(matchMedia("(hover:hover)").matches){tr.parentElement.onmouseenter=()=>paused=true;tr.parentElement.onmouseleave=()=>paused=false}
+ (function step(t){const dt=Math.min(t-last,64);last=t;if(!paused){const half=tr.scrollWidth/2;x-=dt*0.045;if(-x>=half)x+=half;tr.style.transform=`translate3d(${x}px,0,0)`}requestAnimationFrame(step)})(last)})();
+const ACCS={Sky:"#38bdf8",Mint:"#4ade80",Violet:"#a78bfa",Amber:"#fbbf24"};
+function setAcc(c){document.documentElement.style.setProperty("--acc",c);try{localStorage.acc=c}catch(e){}document.querySelectorAll("#acc button").forEach(b=>b.classList.toggle("on",b.dataset.c===c))}
+Object.entries(ACCS).forEach(([n,c])=>{const b=h("button");b.dataset.c=c;b.title=n;b.setAttribute("aria-label","Accent "+n);b.style.background=c;b.onclick=()=>setAcc(c);$("acc").append(b)});
+setAcc((()=>{try{return localStorage.acc}catch(e){}})()||ACCS.Sky);
+addEventListener("mousemove",e=>{const g=$("glow");g.style.left=e.clientX+"px";g.style.top=e.clientY+"px"},{passive:true});
+$("totop").onclick=()=>scrollTo({top:0,behavior:"smooth"});
+addEventListener("scroll",()=>$("totop").classList.toggle("show",scrollY>700),{passive:true});
+
+/* misc */
+$("y").textContent=now.getFullYear();
+const bg=document.querySelector(".burger"),mn=$("menu");
+bg.onclick=()=>{const o=mn.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+mn.onclick=e=>{if(e.target.tagName==="A"){mn.classList.remove("open");bg.setAttribute("aria-expanded",false)}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const links=[...mn.querySelectorAll("a")],secs=links.map(a=>document.querySelector(a.hash));
+addEventListener("scroll",()=>{const y=scrollY+120;let k=-1;secs.forEach((s,i)=>{if(s.offsetTop<=y)k=i});links.forEach((a,i)=>a.classList.toggle("on",i===k));
+ $("prog").style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+"%"},{passive:true});
+</script>
+</body>
+</html>
